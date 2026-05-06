@@ -1,0 +1,9 @@
+{
+  "name": "fsd-tutorial-2-attendance-portal",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "start:backend": "cd server && npm run dev",
+    "start:frontend": "cd client && npm run dev"
+  }
+}
